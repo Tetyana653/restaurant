@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "description": "Context7 MCP — актуальная документация библиотек и фреймворков прямо в контексте. Используй 'use context7' в промте для получения свежей документации."
+    }
+  }
+}
